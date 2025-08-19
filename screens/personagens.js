@@ -27,7 +27,7 @@ export default function App() {
 const style = StyleSheet.create({
     container: {
         flex:1,
-        backgroundColor: '#fff',
+        backgroundColor: '#fff384ff',
         alignItems: 'center',
         justifyContent: 'center',
     },
@@ -69,19 +69,19 @@ const PersonagensSanrio = [
         uid: 3,
         personagem: 'Kuromi', 
         ano: '2005', 
-        img:require('../assets/mymelody.png')
+        img:require('../assets/Kuromi.webp')
     },
     {
         uid: 4,
         personagem: 'Cinnamonroll', 
         ano: '2001', 
-        img:require('../assets/mymelody.png')
+        img:require('../assets/cinnamoroll.png')
     },
     {
         uid: 5,
         personagem: 'Pompompurin', 
         ano: '1996', 
-        img:require('../assets/mymelody.png')
+        img:require('../assets/Pompompurin.png')
     },
 
 
